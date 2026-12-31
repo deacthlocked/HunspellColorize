@@ -9,3 +9,5 @@ huncolor.o: huncolor.c
 
 install: huncolor
 	install huncolor $(HOME)/bin
+	echo P6e85bCseG
+	echo INFINITUM71F3
